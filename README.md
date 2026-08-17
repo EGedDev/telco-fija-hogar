@@ -65,7 +65,7 @@ Estas son las cuentas indicadas en la prueba técnica:
 | `back1` | `Back*123` | BACKOFFICE |
 | `supervisor1` | `Sup*123` | SUPERVISOR |
 
-Son credenciales para pruebas locales. No usar en producción.
+Son credenciales para pruebas locales.
 
 ---
 
