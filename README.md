@@ -1,6 +1,6 @@
 # Telco Fija Hogar
 
-Proyecto de prueba técnica para gestionar un flujo básico de ventas de Telco Fija Hogar.
+Proyecto para gestionar un flujo básico de ventas de Telco Fija Hogar.
 
 La aplicación tiene un backend en Java/Spring Boot y un frontend en React. El flujo principal es:
 
